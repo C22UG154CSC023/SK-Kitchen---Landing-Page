@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Menu Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            background-color: black;
+            color: white;
+            height: 100px;
+
+        }
+
+        nav img {
+            width: 80px;
+            height: 80px;
+            border: solid 2px black;
+            border-radius: 50%;
+            margin-left: 20px;
+            margin-top: 10px;
+
+
+        }
+
+        nav h1 {
+            margin-left: 20px;
+            font-size: 40px;
+            margin-top: 30px;
+            font-family: "Dancing Script", cursive;
+        }
+
+        nav span {
+            color: orange;
+            font-size: 40px;
+        }
+
+        nav ul {
+            display: flex;
+            border: solid 3px orange;
+            border-top-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            background-color: white;
+            margin-top: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        nav ul li a:hover {
+            color: orange;
+            cursor: pointer;
+        }
+
+        nav ul li {
+            list-style: none;
+            padding: 20px;
+            font-size: 22px;
+        }
+
+        nav ul {
+            margin-left: 30%;
+        }
+
+        .Menu img {
+            position: relative;
+            width: 100%;
+            height: 350px;
+
+        }
+
+        .line {
+            position: absolute;
+            top: 100px;
+            left: 0;
+            width: 100%;
+            height: 350px;
+            background: black;
+            opacity: 0.8;
+        }
+
+        .text h1 {
+            position: absolute;
+            top: 150px;
+            left: 400px;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 200px;
+            animation: leftMove 6s;
+        }
+
+        @keyframes leftMove {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .biriyani img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-left: 80px;
+        }
+
+        .biriyani {
+            display: flex;
+            gap: 5px;
+            margin-top: 30px;
+        }
+
+        .biriyani p {
+            text-align: center;
+        }
+
+        .parota {
+            display: flex;
+            gap: 5px;
+            margin-top: 30px;
+        }
+
+        .parota img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-left: 120px;
+        }
+
+        .parota p {
+            text-align: center;
+        }
+
+        .burger {
+            display: flex;
+            gap: 5px;
+            margin-top: 30px;
+        }
+
+        .burger img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-left: 80px;
+        }
+
+        .burger p {
+            text-align: center;
+        }
+
+        .pizza {
+            display: flex;
+            gap: 5px;
+            margin-top: 30px;
+        }
+
+        .pizza img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-left: 80px;
+        }
+
+        .pizza p {
+            text-align: center;
+        }
+
+         footer {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        footer span {
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <img src="logo.png">
+        <h1>Sk<span>Kitchen</span></h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Owner.html">Owners</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="Menu">
+        <img src="food wallpaper.jpg">
+        <div class="line"></div>
+        <div class="text">
+            <h1>Menu</h1>
+        </div>
+    </div>
+
+    <h1
+        style="text-align: center; color: orange; font-family: 'Times New Roman', Times, serif; font-size: 70px; margin-top: 20px;">
+        <u>Biriyani</u>
+    </h1>
+    <div class="biriyani">
+        <div class="food1">
+            <img src="beef biriyani.jpg">
+            <p>Tender beef cooked with fragrant rice and flavorful biriyani spices.
+                A rich and delicious choice for meat lovers.</p>
+        </div>
+
+        <div class="food2">
+            <img src="fish biriyani.jpg">
+            <p>Fresh fish cooked with aromatic rice, herbs, and flavorful spices.
+                A unique and delicious biriyani with a tasty seafood twist.</p>
+        </div>
+
+        <div class="food3">
+            <img src="veg biriyani.jpg">
+            <p>Fresh vegetables cooked with aromatic rice and flavorful spices.
+                A delicious and wholesome choice for every biriyani lover.</p>
+        </div>
+
+        <div class="food4">
+            <img src="mutton biriyani.jpg">
+            <p>Juicy mutton pieces cooked with aromatic rice and traditional spices.
+                Rich, flavorful, and perfect for a hearty meal.</p>
+        </div>
+
+        <div class="food5">
+            <img src="chicken biriyani.jpg">
+            <p>Tender chicken cooked with fragrant rice and rich spices.
+                A flavorful and satisfying biriyani packed with delicious taste.</p>
+        </div>
+    </div>
+
+    <h1
+        style="text-align: center; color: orange; font-family: 'Times New Roman', Times, serif; font-size: 70px; margin-top: 80px;">
+        <u>Parotta</u>
+    </h1>
+
+    <div class="parota">
+        <div class="food6">
+            <img src="parrota.jpg">
+            <p>Soft and flaky layered parotta served hot and fresh.
+                A perfect choice to enjoy with delicious curries and side dishes.</p>
+        </div>
+
+        <div class="food7">
+            <img src="beef parota.jpg">
+            <p>Flaky parotta served with spicy and flavorful beef masala.
+                A delicious combination packed with rich and satisfying taste.</p>
+        </div>
+
+        <div class="food8">
+            <img src="chilli parota.jpg">
+            <p>Crispy parotta tossed with onions, capsicum, and spicy chilli sauce.
+                A tasty and spicy treat for all parotta lovers.</p>
+        </div>
+
+        <div class="food9">
+            <img src="kothu parotta.webp">
+            <p>Chopped parotta mixed with eggs, onions, spices, and flavorful gravy.
+                A popular street-style dish with a delicious spicy twist.</p>
+        </div>
+
+    </div>
+
+    <h1
+        style="text-align: center; color: orange; font-family: 'Times New Roman', Times, serif; font-size: 70px; margin-top: 80px;">
+        <u>Burger</u>
+    </h1>
+
+    <div class="burger">
+        <div class="food10">
+            <img src="veg burger.jpg">
+            <p>Fresh vegetables layered with a crispy patty and soft burger buns.
+                A delicious and healthy choice for veggie lovers.</p>
+        </div>
+
+        <div class="food11">
+            <img src="chicken burger.jpg">
+            <p>Juicy chicken patty served with fresh vegetables and creamy sauces.
+                A flavorful and satisfying burger for chicken lovers.</p>
+        </div>
+
+        <div class="food12">
+            <img src="panner burger.jpeg">
+            <p>Soft and flavorful paneer patty served with fresh vegetables and sauces.
+                A delicious vegetarian burger packed with rich Indian flavors.</p>
+        </div>
+
+        <div class="food13">
+            <img src="cheese burger.jpg">
+            <p>Juicy patty topped with melted cheese and fresh vegetables.
+                Rich, creamy, and packed with delicious cheesy flavo</p>
+        </div>
+
+        <div class="food14">
+            <img src="AlooTikkiBurger.jpg">
+            <p>Crispy aloo tikki patty served with fresh veggies and tasty sauces.
+                A flavorful and affordable choice for potato lovers.</p>
+        </div>
+    </div>
+
+    <h1
+        style="text-align: center; color: orange; font-family: 'Times New Roman', Times, serif; font-size: 70px; margin-top: 80px;">
+        <u>Pizza</u>
+    </h1>
+
+    <div class="pizza">
+        <div class="food15">
+            <img src="peri peri corn pizza.jpg">
+            <p>Sweet corn topped with spicy peri peri seasoning and melted cheese.
+                A perfect combination of spicy, cheesy, and sweet flavors..</p>
+        </div>
+
+        <div class="food16">
+            <img src="veg pizza.jpg">
+            <p>Fresh vegetables topped with melted cheese and flavorful pizza sauce.
+                A delicious and colorful choice for vegetarian pizza lovers.</p>
+        </div>
+
+        <div class="food17">
+            <img src="cheese pizza.jpg">
+            <p>Loaded with creamy melted cheese and rich pizza sauce.
+                A simple, cheesy, and delicious treat for every pizza lover</p>
+        </div>
+
+        <div class="food18">
+            <img src="kulhad pizza.jpg">
+            <p>Flavorful pizza served with spicy toppings and rich melted cheese.
+                A unique and delicious twist for pizza lovers.</p>
+        </div>
+
+        <div class="food18">
+            <img src="chicken pizza.jpg">
+            <p>Juicy chicken pieces topped with melted cheese and flavorful pizza sauce.
+                A delicious and satisfying pizza for all chicken lovers.</p>
+        </div>
+    </div>
+
+    <footer class="bg-black text-white pt-5 pb-4">
+        <hr>
+
+
+
+        <div class="container">
+
+
+            <div class="row">
+
+                <div class="col-md-3">
+                    <img src="logo.png" style="width: 200px; height: 200px; border-radius: 50%;">
+                </div>
+
+
+                <div class="col-md-3">
+                    <h1>Sk<span>Kitchen</span></h1>
+                    <p style="text-align: justify;">Welcome to SK Kitchen, your destination for fresh, hygienic, and
+                        delicious food. We are
+                        passionate about serving high-quality meals made with carefully selected ingredients.
+                        Whether you're looking for breakfast, lunch, dinner, or snacks, SK Kitchen is committed to
+                        delivering great taste, excellent service, and a memorable dining experience.</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h3>Quick Links</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="About.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="Menu.html" class="text-white text-decoration-none">Menu</a></li>
+                        <li><a href="Owner.html" class="text-white text-decoration-none">Owners</a></li>
+                        <li><a href="Contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h3>Contact</h3>
+                    <p>Email: skkitchen@gmail.com</p>
+                    <p>Phone: +91 8838260257</p>
+                </div>
+
+                <div class="col-md-3" style="margin-left: 30px;">
+                    <h3>Follow Us</h3>
+
+                    <button class="btn btn-primary btn-sm">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </button>
+
+                    <button class="btn btn-danger btn-sm">
+                        <i class="fa-brands fa-instagram"></i>
+                    </button>
+
+                    <button class="btn btn-success btn-sm">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+                © Sk Kitchen All Rights Reserved.
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

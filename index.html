@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body {
+            font-family: "Dancing Script", cursive;
+            margin: 0%;
+            padding: 0%;
+            background-color: white;
+            color: black;
+        }
+
+        nav {
+            display: flex;
+            background-color: black;
+            color: white;
+            height: 100px;
+
+        }
+
+        nav img {
+            width: 80px;
+            height: 80px;
+            border: solid 2px black;
+            border-radius: 50%;
+            margin-left: 20px;
+            margin-top: 10px;
+
+
+        }
+
+        nav h1 {
+            margin-left: 20px;
+            font-size: 40px;
+            margin-top: 30px;
+            font-family: "Dancing Script", cursive;
+        }
+
+        nav span {
+            color: orange;
+            font-size: 40px;
+        }
+
+        nav ul {
+            display: flex;
+            border: solid 3px orange;
+            border-top-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            background-color: white;
+            margin-top: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        nav ul li a:hover {
+            color: orange;
+            cursor: pointer;
+        }
+
+        nav ul li {
+            list-style: none;
+            padding: 20px;
+            font-size: 22px;
+        }
+
+        nav ul {
+            margin-left: 30%;
+        }
+
+        .home img {
+            width: 100%;
+            height: 700px;
+
+
+        }
+
+        .home {
+            position: relative;
+        }
+
+
+        .screen {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: black;
+            opacity: 0.8;
+        }
+
+        .full {
+            display: flex;
+        }
+
+        .text h1 {
+            position: absolute;
+            top: 200px;
+            left: 50px;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 65px;
+            animation: leftMove 6s;
+
+
+        }
+
+        @keyframes leftMove {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+
+        .text span {
+            color: orange;
+        }
+
+        .img img {
+            position: absolute;
+            width: 400px;
+            height: 450px;
+            border-top-left-radius: 100px;
+            opacity: 0.9;
+            animation: rightMove 6s;
+            border: solid white 3px;
+            top: 200px;
+            left: 65%;
+        }
+
+        @keyframes rightMove {
+            from {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .ab {
+            display: flex;
+            padding: 50px;
+            margin-top: 80px;
+            gap: 30px;
+        }
+
+        .ab .pic img {
+
+            border-radius: 20px;
+            animation: leftMove 6s;
+        }
+
+        @keyframes leftMove {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .abt {
+            animation: rightMove 6s;
+        }
+
+        @keyframes rightMove {
+            from {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+
+        .abt h1 {
+            color: orange;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 40px;
+        }
+
+        .abt p {
+            text-align: justify;
+            font-size: 30px;
+        }
+
+        .carousel-item img {
+            width: 300px;
+            height: 800px;
+        }
+
+        .map {
+            margin-top: 40px;
+        }
+
+        footer{
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        footer span{
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <img src="logo.png">
+        <h1>Sk<span>Kitchen</span></h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="Owner.html">Owners</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div id="#Home">
+        <div class="home">
+            <img src="background.png">
+            <div class="screen"></div>
+            <div class="full">
+                <div class="text">
+                    <h1>Welcome to <br>
+                        The <span>Sk Kitchen</span><br>
+                        Experience the Taste of <br>
+                        our foods.</h1>
+                </div>
+                <div class="img">
+                    <img src="walllpaper.png">
+                </div>
+            </div>
+        </div>
+
+        <div class="ab">
+            <div class="pic">
+                <div class="card" style="width: 18rem; background:black; color: white;">
+                    <img src="cooking.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title" style="font-family: 'Times New Roman', Times, serif;">About<span
+                                style="color: orange;">Us</span></h5>
+                        <p class="card-text" style="font-family: 'Times New Roman', Times, serif;">If you'd like to
+                            learn more about me and our team, click the button below.</p>
+                        <a href="About.html" class="btn btn-primary"
+                            style="font-family: 'Times New Roman', Times, serif; background-color: orange; border-color: orange;">Our
+                            Story</a>
+                    </div>
+                </div>
+            </div>
+            <div class="abt">
+                <h1>A Journey of <span style="color:#1E293B;">Sk Kitchen</span>...</h1>
+                <P>Welcome to SK Kitchen, where every meal is prepared with passion and care. We believe that delicious
+                    food brings people together and creates unforgettable memories. Our goal is to share simple,
+                    healthy, and flavorful recipes that anyone can enjoy. We use fresh ingredients to make every dish
+                    tasty and satisfying. Whether you are a beginner or an experienced cook, our recipes are easy to
+                    follow. At SK Kitchen, quality, hygiene, and customer satisfaction are our top priorities. We love
+                    exploring new flavors while preserving the taste of traditional cooking. Every recipe is made with
+                    love, dedication, and creativity. Thank you for being a part of the SK Kitchen family. Let's cook,
+                    enjoy, and create wonderful memories together!</P>
+            </div>
+        </div>
+        <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+            <div class="carousel-inner">
+                <div class="screen"></div>
+                <div class="carousel-item active">
+                    <img src="reviews.jpeg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="review2.jpeg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="review.png" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d497531.3783529555!2d80.21278182327134!3d13.037970286270065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1ssk%20kitchen!5e0!3m2!1sen!2sin!4v1785904983327!5m2!1sen!2sin"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <footer class="bg-dark text-white pt-5 pb-4">
+            <div class="container">
+
+                <div class="row">
+
+
+                    <div class="col-md-3">
+                        <h1>Sk<span>Kitchen</span></h1>
+                        <p style="text-align: justify;">Welcome to SK Kitchen, your destination for fresh, hygienic, and delicious food. We are
+                            passionate about serving high-quality meals made with carefully selected ingredients.
+                            Whether you're looking for breakfast, lunch, dinner, or snacks, SK Kitchen is committed to
+                            delivering great taste, excellent service, and a memorable dining experience.</p>
+                    </div>
+
+                    <div class="col-md-3">
+                        <h3>Quick Links</h3>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                            <li><a href="About.html" class="text-white text-decoration-none">About</a></li>
+                            <li><a href="menu.html" class="text-white text-decoration-none">Menu</a></li>
+                            <li><a href="Owner.html" class="text-white text-decoration-none">Owners</a></li>
+                            <li><a href="Contact.html" class="text-white text-decoration-none">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-3">
+                        <h3>Contact</h3>
+                        <p>Email: skkitchen@gmail.com</p>
+                        <p>Phone: +91 8838260257</p>
+                    </div>
+
+                    <div class="col-md-3">
+                        <h3>Follow Us</h3>
+
+                        <button class="btn btn-primary btn-sm">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </button>
+
+                        <button class="btn btn-danger btn-sm">
+                            <i class="fa-brands fa-instagram"></i>
+                        </button>
+
+                        <button class="btn btn-success btn-sm">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="text-center">
+                    © Sk Kitchen All Rights Reserved.
+                </div>
+
+            </div>
+        </footer>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>

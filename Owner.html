@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Owner page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            background-color: black;
+            color: white;
+            height: 100px;
+
+        }
+
+        nav img {
+            width: 80px;
+            height: 80px;
+            border: solid 2px black;
+            border-radius: 50%;
+            margin-left: 20px;
+            margin-top: 10px;
+
+
+        }
+
+        nav h1 {
+            margin-left: 20px;
+            font-size: 40px;
+            margin-top: 30px;
+            font-family: "Dancing Script", cursive;
+        }
+
+        nav span {
+            color: orange;
+            font-size: 40px;
+        }
+
+        nav ul {
+            display: flex;
+            border: solid 3px orange;
+            border-top-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            background-color: white;
+            margin-top: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        nav ul li a:hover {
+            color: orange;
+            cursor: pointer;
+        }
+
+        nav ul li {
+            list-style: none;
+            padding: 20px;
+            font-size: 22px;
+        }
+
+        nav ul {
+            margin-left: 30%;
+        }
+
+        .bg img {
+            width: 100%;
+            height: 400px;
+            position: relative;
+        }
+
+        .line {
+            position: absolute;
+            opacity: 0.7;
+            background-color: black;
+            top: 100px;
+            left: 0;
+            width: 100%;
+            height: 400px;
+        }
+
+        .title {
+            position: absolute;
+            top: 200px;
+            left: 200px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 80px;
+            display: flex;
+            animation: leftMove 6s;
+        }
+
+        @keyframes leftMove {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .title img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            animation: rightMove 6s;
+            margin-left: 200px;
+        }
+
+        @keyframes rightMove {
+            from {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .profile {
+            display: flex;
+            gap: 15%;
+            margin-top: 30px;
+            animation: fadeIn 6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .profile .pic img {
+            width: 400px;
+            height: 400px;
+            border-radius: 50px;
+            margin-left: 30px;
+        }
+
+        .text {
+            font-family: "Dancing Script", cursive;
+        }
+
+        .text p {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .sec1 {
+            border: solid 3px red;
+            border-radius: 20px;
+            width: 350px;
+            height: 400px;
+        }
+
+        .sec1 h5 {
+            text-align: center;
+        }
+
+        .sec1 img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: red;
+            margin-left: 120px;
+        }
+
+        .section {
+            display: flex;
+            gap: 50px;
+            justify-content: center;
+            margin-top: 100px;
+            animation: fadeIn 6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .section p {
+            text-align: center;
+            font-family: "Dancing Script", cursive;
+            font-size: 19px;
+            color: orange;
+        }
+
+        .section li {
+            margin-left: 80px;
+            font-family: "Dancing Script", cursive;
+            color: orange;
+        }
+
+        .en p {
+            font-family: "Dancing Script", cursive;
+        }
+
+          footer {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        footer span {
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <img src="logo.png">
+        <h1>Sk<span>Kitchen</span></h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="Owner.html">Owners</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="set1">
+        <div class="bg">
+            <img src="office.jpeg">
+        </div>
+        <div class="line"></div>
+        <div class="title">
+            <p>Owner Of <br><span style="color: orange; font-size: 100px;">Sk Kitchen</span></p>
+            <img src="logo.png">
+        </div>
+    </div>
+
+    <div class="profile">
+        <div class="pic">
+            <img src="set pic.jpeg">
+        </div>
+
+        <div class="text">
+            <h3 style="color: red;">About The Owner</h3>
+            <h1 style="font-family: 'Times New Roman', Times, serif;">THE PASSION BEHIND<br><span
+                    style="color: red;">Sk</span> KITCHEN</h1>
+            <p>Hii! I'm Stephen Raj, the founder and owner of SK Kitchen.
+                Cooking has always been more than just a skill for me -it's a passion that brings people together and
+                creates
+                memories around the table. With SK Ktchen, my dream is to serve delicious, high-quality,and hygienic
+                food that makes every customer feel at home.
+            </p>
+            <br>
+            <p>Every recipe is crafted with love, the finest ingredients, and a commitment to excellent taste and
+                service.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="sec1">
+            <br>
+            <img src="own logo.jpg">
+            <br><br>
+            <h5>MY STORY</h5>
+            <br>
+            <P>SK Kitchen was born from a simple dream - to serve food that is not only tasty but also
+                healthy and made with honesty. From a small idea in my kitchen to serving so many amazing customers
+                today, this journey has been increadible and fulfilling.
+            </P>
+        </div>
+
+        <div class="sec1">
+            <br>
+            <img src="target.jpg">
+            <br><br>
+            <h5>OUR MISSION</h5>
+            <br>
+            <P>To deliver fresh, tasty,and affordable food that exceeds expectations. we are dedicated to maintaining
+                tha highes standards of quality,
+                hygiene,and customer satisfaction in every dish we serve.
+            </P>
+        </div>
+
+
+        <div class="sec1">
+            <br>
+            <img src="badge.png">
+            <br><br>
+            <h5>MY VALUES</h5>
+            <br>
+            <P>
+            <ol>
+                <li>Quality ingredients</li>
+                <li>Hygienic Preparation</li>
+                <li>Customer Satisfaction</li>
+                <li>Passion for perfection</li>
+                <li>Honesty & Transparency</li>
+            </ol>
+            </P>
+        </div>
+    </div>
+    <div class="en">
+        <p style="text-align: center; font-size: 30px; margin-top: 70px;">" Good food brings people togethaer and that's
+            exactly what we do at <span style="color: red;">SK Kitchen.</span> "</p>
+    </div>
+
+    <footer class="bg-black text-white pt-5 pb-4">
+        <hr>
+
+
+
+        <div class="container">
+
+
+            <div class="row">
+
+                <div class="col-md-3">
+                    <img src="logo.png" style="width: 200px; height: 200px; border-radius: 50%;">
+                </div>
+
+
+                <div class="col-md-3">
+                    <h1>Sk<span>Kitchen</span></h1>
+                    <p style="text-align: justify;">Welcome to SK Kitchen, your destination for fresh, hygienic, and
+                        delicious food. We are
+                        passionate about serving high-quality meals made with carefully selected ingredients.
+                        Whether you're looking for breakfast, lunch, dinner, or snacks, SK Kitchen is committed to
+                        delivering great taste, excellent service, and a memorable dining experience.</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h3>Quick Links</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="About.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="Menu.html" class="text-white text-decoration-none">Menu</a></li>
+                        <li><a href="Owner.html" class="text-white text-decoration-none">Owners</a></li>
+                        <li><a href="Contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h3>Contact</h3>
+                    <p>Email: skkitchen@gmail.com</p>
+                    <p>Phone: +91 8838260257</p>
+                </div>
+
+                <div class="col-md-3" style="margin-left: 30px;">
+                    <h3>Follow Us</h3>
+
+                    <button class="btn btn-primary btn-sm">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </button>
+
+                    <button class="btn btn-danger btn-sm">
+                        <i class="fa-brands fa-instagram"></i>
+                    </button>
+
+                    <button class="btn btn-success btn-sm">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+                © Sk Kitchen All Rights Reserved.
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
